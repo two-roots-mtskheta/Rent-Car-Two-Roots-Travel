@@ -256,6 +256,12 @@
       gap: 16px;
     }
 
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -266,6 +272,35 @@
       flex-direction: column;
       justify-content: space-between;
       gap: 12px;
+    }
+
+    .gallery-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      padding: 16px 18px;
+    }
+
+    .gallery-caption h3 {
+      color: #fff;
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .gallery-caption p {
+      color: var(--muted);
+      font-size: 13px;
     }
 
     .tag {
@@ -431,6 +466,7 @@
   <div class="container nav-inner">
     <a href="#fleet" data-t="navFleet">Vehicles</a>
     <a href="#services" data-t="navServices">Services</a>
+    <a href="#gallery" data-t="navGallery">Guest Care</a>
     <a href="#booking" data-t="navBooking">Request a Car</a>
     <a href="#network" data-t="navNetwork">Two Roots Network</a>
   </div>
@@ -530,6 +566,31 @@
     </div>
   </section>
 
+  <section id="gallery">
+    <div class="container">
+      <h2 class="section-title" data-t="galleryTitle">Personal Care from Arrival to Departure</h2>
+      <div class="accent-line"></div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card">
+          <img src="./file_00000000d86c8211b409cdc9969d0029.png" alt="Driver assisting traveler with hotel check-in" />
+          <div class="gallery-caption">
+            <h3 data-t="gal1Title">Hotel Check-In &amp; Guest Assistance</h3>
+            <p data-t="gal1Desc">Personal coordination at the hotel so guests settle in smoothly from the first hour.</p>
+          </div>
+        </article>
+
+        <article class="gallery-card">
+          <img src="./file_1792875184538.png" alt="Airport farewell and departure assistance" />
+          <div class="gallery-caption">
+            <h3 data-t="gal2Title">Airport Departure &amp; Farewell</h3>
+            <p data-t="gal2Desc">Punctual airport transfers and warm send-off at the end of every journey.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section id="booking" class="booking-section">
     <div class="container">
       <h2 class="section-title" data-t="bookTitle">Quick Vehicle Request</h2>
@@ -592,7 +653,6 @@
         <div class="eco-links">
           <a class="btn btn-accent" href="https://chargalilegacy.github.io/Travel-Two-Roots-Georgia-/" target="_blank" rel="noopener noreferrer" data-t="linkTours">Travel Two Roots Georgia →</a>
           <a class="btn btn-fb" href="https://www.facebook.com/share/1DpQSXnME1/" target="_blank" rel="noopener noreferrer" data-t="linkFb">Rent Car Facebook Page →</a>
-          <a class="btn" href="https://mediterraneanco-sketch.github.io/" target="_blank" rel="noopener noreferrer" data-t="linkHub">Founder Hub →</a>
         </div>
       </div>
     </div>
@@ -613,6 +673,7 @@
       fbBtn: "Facebook Page",
       navFleet: "Vehicles",
       navServices: "Services",
+      navGallery: "Guest Care",
       navBooking: "Request a Car",
       navNetwork: "Two Roots Network",
       heroPill: "PART OF TWO ROOTS TRAVEL GEORGIA",
@@ -647,6 +708,11 @@
       srv2Desc: "Travel stress-free with a trusted driver and optional language support (EN / KA / AR / RU).",
       srv3Title: "Self-Drive Daily & Weekly Rental",
       srv3Desc: "Flexible daily or multi-day rental terms with transparent conditions and roadside assistance.",
+      galleryTitle: "Personal Care from Arrival to Departure",
+      gal1Title: "Hotel Check-In & Guest Assistance",
+      gal1Desc: "Personal coordination at the hotel so guests settle in smoothly from the first hour.",
+      gal2Title: "Airport Departure & Farewell",
+      gal2Desc: "Punctual airport transfers and warm send-off at the end of every journey.",
       bookTitle: "Quick Vehicle Request",
       lblCar: "Vehicle Category",
       lblMode: "Driver Option",
@@ -659,7 +725,6 @@
       netDesc: "Looking for full custom itineraries, cultural tours, or mountain eco-stays in Georgia, the Middle East, and East Africa? Explore our main travel platform and official Facebook community.",
       linkTours: "Travel Two Roots Georgia →",
       linkFb: "Rent Car Facebook Page →",
-      linkHub: "Founder Hub →",
       footerText: "© 2026 Rent Car Two Roots Travel · Georgia. All rights reserved."
     },
     ka: {
@@ -668,6 +733,7 @@
       fbBtn: "Facebook გვერდი",
       navFleet: "ავტოპარკი",
       navServices: "სერვისები",
+      navGallery: "სტუმრის ზრუნვა",
       navBooking: "მოთხოვნა",
       navNetwork: "Two Roots ქსელი",
       heroPill: "TWO ROOTS TRAVEL GEORGIA-ს მიმართულება",
@@ -702,6 +768,11 @@
       srv2Desc: "იმოგზაურეთ მშვიდად გამოცდილ მძღოლთან და ენობრივ მხარდაჭერასთან ერთად (KA / EN / AR / RU).",
       srv3Title: "დღიური და გრძელვადიანი გაქირავება",
       srv3Desc: "მოქნილი პირობები, გამჭვირვალე ტარიფები და ტექნიკური დახმარება გზაზე.",
+      galleryTitle: "პირადი ყურადღება ჩამოსვლიდან გამგზავრებამდე",
+      gal1Title: "სასტუმროში დაბინავება და მხარდაჭერა",
+      gal1Desc: "მძღოლისა და გუნდის პირადი დახმარება სასტუმროში, რათა სტუმარი პირველივე საათიდან კომფორტულად მოეწყოს.",
+      gal2Title: "აეროპორტში გაცილება და დახვედრა",
+      gal2Desc: "ზუსტი ტრანსფერები და თბილი გაცილება მოგზაურობის დასრულებისას.",
       bookTitle: "სწრაფი მოთხოვნა",
       lblCar: "ავტომობილის კატეგორია",
       lblMode: "მძღოლის არჩევანი",
@@ -714,7 +785,6 @@
       netDesc: "გსურთ სრული ინდივიდუალური ტური, კულტურული მარშრუტი ან დასვენება მთაში? ეწვიეთ ჩვენს მთავარ სამოგზაურო პლატფორმასა და Facebook გვერდს.",
       linkTours: "Travel Two Roots Georgia →",
       linkFb: "Rent Car Facebook გვერდი →",
-      linkHub: "მთავარი პორტფოლიო →",
       footerText: "© 2026 Rent Car Two Roots Travel · საქართველო. ყველა უფლება დაცულია."
     }
   };
