@@ -26,7 +26,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Georgian", Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Georgian", "Noto Sans Arabic", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
@@ -48,7 +48,7 @@
       justify-content: space-between;
       min-height: 74px;
       padding: 8px 0;
-      gap: 14px;
+      gap: 12px;
     }
     .brand-link { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .brand-logo {
@@ -63,8 +63,8 @@
     .brand-title { display: block; font-size: 15.5px; font-weight: 700; color: var(--teal-dark); line-height: 1.2; }
     .brand-sub { display: block; font-size: 11px; font-weight: 600; color: var(--copper); margin-top: 2px; }
 
-    .nav-desktop { display: flex; align-items: center; gap: 24px; }
-    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 600; }
+    .nav-desktop { display: flex; align-items: center; gap: 20px; }
+    .nav-links { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; white-space: nowrap; }
     .nav-links a:hover { color: var(--copper); }
 
     .lang-switch {
@@ -73,6 +73,7 @@
       border: 1px solid var(--border);
       border-radius: 9px;
       padding: 2px;
+      flex-shrink: 0;
     }
     .lang-btn {
       border: 0;
@@ -80,7 +81,7 @@
       color: var(--muted);
       font-size: 12px;
       font-weight: 700;
-      padding: 6px 11px;
+      padding: 6px 10px;
       border-radius: 7px;
       cursor: pointer;
     }
@@ -99,6 +100,7 @@
       font-size: 20px;
       font-weight: 700;
       cursor: pointer;
+      flex-shrink: 0;
     }
     .mobile-menu {
       display: none;
@@ -121,7 +123,8 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
+      flex-wrap: wrap;
       padding-top: 12px;
       border-top: 1px solid var(--border);
     }
@@ -144,6 +147,8 @@
     .btn-teal:hover { background: var(--teal-dark); }
     .btn-outline { background: var(--surface); color: var(--teal-dark); border-color: var(--border); }
     .btn-outline:hover { border-color: var(--teal); background: var(--surface-soft); }
+    .btn-small { padding: 7px 12px; font-size: 12px; border-radius: 8px; }
+    .btn-danger { background: #9E2A2B; color: #FFFFFF; border-color: #9E2A2B; }
 
     .hero {
       padding: 56px 0 52px;
@@ -162,7 +167,7 @@
       border-radius: 999px;
       margin-bottom: 14px;
     }
-    .hero h1 { font-size: clamp(30px, 4.3vw, 48px); line-height: 1.15; color: var(--teal-dark); margin-bottom: 16px; }
+    .hero h1 { font-size: clamp(28px, 4.2vw, 46px); line-height: 1.15; color: var(--teal-dark); margin-bottom: 16px; }
     .hero-desc { font-size: 16px; color: var(--muted); max-width: 560px; margin-bottom: 24px; }
     .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
@@ -187,7 +192,16 @@
     .pillar span { font-size: 12.5px; color: var(--muted); }
 
     .section { padding: 68px 0; }
+    .section-head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 34px;
+    }
     .section-head { max-width: 680px; margin-bottom: 34px; }
+    .section-head-row .section-head { margin-bottom: 0; }
     .section-head h2 { font-size: clamp(24px, 3.2vw, 34px); line-height: 1.2; color: var(--teal-dark); margin-bottom: 8px; }
     .section-head p { font-size: 15px; color: var(--muted); }
 
@@ -247,6 +261,11 @@
       font-size: 13.5px;
       color: rgba(255, 255, 255, 0.92);
     }
+    html[dir="rtl"] .partner-box {
+      border-left: 0;
+      border-right: 3px solid var(--copper);
+      border-radius: 10px 0 0 10px;
+    }
     .partner-box strong { display: block; color: var(--gold); margin-bottom: 4px; }
     .charter-card {
       background: rgba(255, 255, 255, 0.05);
@@ -263,6 +282,42 @@
     }
     .charter-card h3 { font-size: 18px; margin-bottom: 12px; }
     .charter-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; color: rgba(255, 255, 255, 0.85); margin-bottom: 20px; }
+
+    /* ================= NEWS & ADMIN WINDOW ================= */
+    .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .news-date { font-size: 12px; font-weight: 700; color: var(--copper); }
+    .news-card h3 { font-size: 17px; color: var(--teal-dark); }
+    .news-card p { font-size: 13.5px; color: var(--muted); }
+    .news-del-row { margin-top: auto; padding-top: 8px; }
+
+    .admin-box {
+      display: none;
+      margin-top: 24px;
+      background: var(--surface);
+      border: 2px solid var(--copper);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .admin-box.open { display: block; }
+    .admin-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
 
     .quote-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: start; }
     .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
@@ -315,13 +370,13 @@
       color: rgba(255, 255, 255, 0.72);
     }
 
-    @media (max-width: 920px) {
-      .hero-grid, .charter-grid, .quote-grid, .fleet-grid { grid-template-columns: 1fr; }
-      .pillars-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 768px) {
+    @media (max-width: 1024px) {
       .nav-desktop { display: none; }
       .menu-btn { display: inline-flex; }
+    }
+    @media (max-width: 920px) {
+      .hero-grid, .charter-grid, .quote-grid, .fleet-grid, .news-grid { grid-template-columns: 1fr; }
+      .pillars-grid { grid-template-columns: repeat(2, 1fr); }
     }
     @media (max-width: 540px) {
       .form-row, .pillars-grid { grid-template-columns: 1fr; }
@@ -344,6 +399,7 @@
         <nav class="nav-links" aria-label="Primary navigation">
           <a href="#vehicles" data-t="navVehicles">ავტოპარკი</a>
           <a href="#aviation" data-t="navAviation">კერძო ჩარტერი</a>
+          <a href="#news" data-t="navNews">სიახლეები</a>
           <a href="#quote" data-t="navQuote">მოთხოვნა</a>
           <a href="#contact" data-t="navContact">კონტაქტი</a>
         </nav>
@@ -351,6 +407,7 @@
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button id="btn-ka" class="lang-btn active" type="button" onclick="setLang('ka')">ქარ</button>
           <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+          <button id="btn-ar" class="lang-btn" type="button" onclick="setLang('ar')">العربية</button>
         </div>
       </div>
 
@@ -363,6 +420,7 @@
         <nav class="mobile-links" aria-label="Mobile navigation">
           <a href="#vehicles" onclick="closeMenu()" data-t="navVehicles">ავტოპარკი</a>
           <a href="#aviation" onclick="closeMenu()" data-t="navAviation">კერძო ჩარტერი</a>
+          <a href="#news" onclick="closeMenu()" data-t="navNews">სიახლეები</a>
           <a href="#quote" onclick="closeMenu()" data-t="navQuote">მოთხოვნა</a>
           <a href="#contact" onclick="closeMenu()" data-t="navContact">კონტაქტი</a>
         </nav>
@@ -370,6 +428,7 @@
           <div class="lang-switch" role="group" aria-label="Mobile language switcher">
             <button id="m-btn-ka" class="lang-btn active" type="button" onclick="setLang('ka')">ქარ</button>
             <button id="m-btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+            <button id="m-btn-ar" class="lang-btn" type="button" onclick="setLang('ar')">العربية</button>
           </div>
           <a href="#quote" class="btn btn-primary" style="padding: 9px 15px; font-size: 13px;" onclick="closeMenu()" data-t="heroCta">მოითხოვე შეთავაზება</a>
         </div>
@@ -502,6 +561,47 @@
       </div>
     </section>
 
+    <!-- NEWS & OWNER-ONLY PUBLISHER -->
+    <section id="news" class="section">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <h2 data-t="newsTitle">სიახლეები და განახლებები</h2>
+            <p data-t="newsSub">მიმდინარე მარშრუტები, სეზონური განახლებები და სერვისის სიახლეები.</p>
+          </div>
+          <button type="button" class="btn btn-outline btn-small" onclick="openAdminModal()" data-t="adminBtn">
+            სიახლის დამატება (მფლობელი)
+          </button>
+        </div>
+
+        <div id="newsList" class="news-grid"></div>
+
+        <div id="adminPanel" class="admin-box">
+          <div class="admin-header">
+            <h3 style="color:var(--teal-dark); font-size:18px;" data-t="adminPanelTitle">სიახლის გამოქვეყნება (მხოლოდ ადმინისტრატორისთვის)</h3>
+            <button type="button" class="btn btn-outline btn-small" onclick="lockAdmin()" data-t="adminLockBtn">გამოსვლა / დახურვა</button>
+          </div>
+          <form id="newsForm" onsubmit="handleNewsAdd(event)">
+            <div class="form-row">
+              <div class="field">
+                <label for="newsTitleInput" data-t="lblNewsTitle">სათაური *</label>
+                <input id="newsTitleInput" type="text" required />
+              </div>
+              <div class="field">
+                <label for="newsDateInput" data-t="lblNewsDate">თარიღი</label>
+                <input id="newsDateInput" type="text" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="newsBodyInput" data-t="lblNewsBody">ტექსტი *</label>
+              <textarea id="newsBodyInput" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-teal" data-t="publishNewsBtn">სიახლის დამატება</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <section id="quote" class="section">
       <div class="container">
         <div class="section-head">
@@ -529,7 +629,6 @@
                 </div>
               </div>
 
-              <!-- Car Rental / Mountain Route Fields -->
               <div id="rentalFields" class="dynamic-group active">
                 <div class="form-row">
                   <div class="field">
@@ -559,7 +658,6 @@
                 </div>
               </div>
 
-              <!-- Transfer / Charter Fields -->
               <div id="routeFields" class="dynamic-group">
                 <div class="form-row">
                   <div class="field">
@@ -653,26 +751,51 @@
   </footer>
 
   <script>
+    const ADMIN_PIN = "2026";
+    const NEWS_STORAGE_KEY = "two_roots_news_v1";
+
     let currentLang = "ka";
+    let adminUnlocked = false;
+
+    const defaultNews = [
+      {
+        id: "n1",
+        date: "2026",
+        title: "4×4 მთის მარშრუტები და ყაზბეგი / ჩარგალი",
+        body: "მთისა და ტყის გზებისთვის ხელმისაწვდომია 4×4 SUV კატეგორიის ავტომობილები — მძღოლით ან Self-Drive პირობებით."
+      },
+      {
+        id: "n2",
+        date: "2026",
+        title: "აეროპორტში მიწოდება და VIP ტრანსფერები",
+        body: "წინასწარი შეთანხმებით შესაძლებელია ავტომობილის მიწოდება აეროპორტში ან სტუმრების დახვედრა დანიშნულების ადგილზე."
+      },
+      {
+        id: "n3",
+        date: "2026",
+        title: "კერძო ჩარტერის მოთხოვნები პარტნიორ ოპერატორებთან",
+        body: "ინდივიდუალური და ბიზნეს ფრენების მოთხოვნები მუშავდება პარტნიორ საავიაციო ოპერატორებთან დამატებითი სახმელეთო ტრანსფერით."
+      }
+    ];
 
     const categoriesByKind = {
       car: [
-        { id: "sedan", ka: "სედანი / ჰიბრიდი", en: "Sedan / Hybrid" },
-        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads" },
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan" }
+        { id: "sedan", ka: "სედანი / ჰიბრიდი", en: "Sedan / Hybrid", ar: "سيدان / هايبرد" },
+        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads", ar: "دفع رباعي 4×4 / طرق جبلية" },
+        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan", ar: "سيارة VIP / ميني فان" }
       ],
       mountain: [
-        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads" },
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan" }
+        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads", ar: "دفع رباعي 4×4 / طرق جبلية" },
+        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan", ar: "سيارة VIP / ميني فان" }
       ],
       transfer: [
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan" },
-        { id: "sedan", ka: "სედანი / ჰიბრიდი", en: "Sedan / Hybrid" },
-        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads" }
+        { id: "vip", ka: "VIP ავტომობილი / მინივენი", en: "VIP Vehicle / Minivan", ar: "سيارة VIP / ميني فان" },
+        { id: "sedan", ka: "სედანი / ჰიბრიდი", en: "Sedan / Hybrid", ar: "سيدان / هايبرد" },
+        { id: "suv", ka: "4×4 SUV / მთის გზები", en: "4×4 SUV / Mountain Roads", ar: "دفع رباعي 4×4 / طرق جبلية" }
       ],
       charter: [
-        { id: "vip", ka: "VIP ავტომობილი / მინივენი (დახვედრა)", en: "VIP Vehicle / Minivan (Arrival)" },
-        { id: "suv", ka: "4×4 SUV / მთის გზები (დახვედრა)", en: "4×4 SUV / Mountain Roads (Arrival)" }
+        { id: "vip", ka: "VIP ავტომობილი / მინივენი (დახვედრა)", en: "VIP Vehicle / Minivan (Arrival)", ar: "سيارة VIP / ميني فان (استقبال)" },
+        { id: "suv", ka: "4×4 SUV / მთის გზები (დახვედრა)", en: "4×4 SUV / Mountain Roads (Arrival)", ar: "دفع رباعي 4×4 / طرق جبلية (استقبال)" }
       ]
     };
 
@@ -681,6 +804,7 @@
         brandSub: "ავტოგაქირავება · VIP ტრანსფერები · კერძო ჩარტერი",
         navVehicles: "ავტოპარკი",
         navAviation: "კერძო ჩარტერი",
+        navNews: "სიახლეები",
         navQuote: "მოთხოვნა",
         navContact: "კონტაქტი",
         heroEyebrow: "TWO ROOTS TRAVEL · საქართველო",
@@ -730,6 +854,16 @@
         jetS2: "2. პარტნიორი ოპერატორების მეშვეობით ვამოწმებთ ვარიანტებს.",
         jetS3: "3. საჭიროებისამებრ ვამატებთ სახმელეთო ტრანსფერს.",
         jetCta: "მოითხოვე ჩარტერის შეთავაზება",
+        newsTitle: "სიახლეები და განახლებები",
+        newsSub: "მიმდინარე მარშრუტები, სეზონური განახლებები და სერვისის სიახლეები.",
+        adminBtn: "სიახლის დამატება (მფლობელი)",
+        adminPanelTitle: "სიახლის გამოქვეყნება (მხოლოდ ადმინისტრატორისთვის)",
+        adminLockBtn: "დახურვა",
+        lblNewsTitle: "სათაური *",
+        lblNewsDate: "თარიღი",
+        lblNewsBody: "ტექსტი *",
+        publishNewsBtn: "სიახლის დამატება",
+        delNewsBtn: "წაშლა",
         formSectionTitle: "მოითხოვე შეთავაზება",
         formSectionSub: "აირჩიე სერვისი და ავტომობილის კატეგორია — ველები მოერგება არჩეულ სერვისს და მოამზადებს WhatsApp შეტყობინებას.",
         lblKind: "სერვისი *",
@@ -774,6 +908,7 @@
         brandSub: "CAR RENTAL · VIP TRANSFERS · PRIVATE CHARTER",
         navVehicles: "Fleet",
         navAviation: "Private Charter",
+        navNews: "News",
         navQuote: "Request",
         navContact: "Contact",
         heroEyebrow: "TWO ROOTS TRAVEL · GEORGIA",
@@ -823,6 +958,16 @@
         jetS2: "2. We check charter options with partner operators.",
         jetS3: "3. Ground VIP transfer can be added on arrival.",
         jetCta: "Request Charter Quote",
+        newsTitle: "News & Updates",
+        newsSub: "Active routes, seasonal updates, and service announcements.",
+        adminBtn: "Add News (Owner)",
+        adminPanelTitle: "Publish News (Owner Only)",
+        adminLockBtn: "Close",
+        lblNewsTitle: "Title *",
+        lblNewsDate: "Date",
+        lblNewsBody: "Content *",
+        publishNewsBtn: "Publish News",
+        delNewsBtn: "Delete",
         formSectionTitle: "Request a Quote",
         formSectionSub: "Select service and vehicle category — fields adapt automatically and prepare your WhatsApp request.",
         lblKind: "Service *",
@@ -862,8 +1007,224 @@
         footerSub: "Direct contact: +995 599 426 782",
         copyright: "© 2026 Rent Car Two Roots Travel. All rights reserved.",
         partnerFoot: "Private charters are fulfilled through partner aviation operators."
+      },
+      ar: {
+        brandSub: "تأجير سيارات · نقل VIP · طيران خاص",
+        navVehicles: "الأسطول",
+        navAviation: "طيران خاص",
+        navNews: "الأخبار",
+        navQuote: "طلب عرض",
+        navContact: "تواصل معنا",
+        heroEyebrow: "TWO ROOTS TRAVEL · جورجيا",
+        heroTitle: "جورجيا بإيقاعك وراحة أعمالك",
+        heroDesc: "تأجير سيارات موثوق للمدن والطرق الجبلية، توصيل واستقبال في المطار، وتنسيق رحلات الطيران الخاص عبر مشغلين شركاء.",
+        heroCta: "اطلب عرض سعر",
+        heroWa: "راسلنا عبر واتساب",
+        cardTag: "تنسيق سريع",
+        heroCardTitle: "تخطيط سهل ومباشر في جورجيا",
+        heroCardDesc: "اختر الخدمة وفئة المركبة ليتم تجهيز رسالة منظمة للإرسال عبر واتساب.",
+        heroH1: "تأجير سيارات، مسار جبلي 4×4، نقل وطيران خاص",
+        heroH2: "مع سائق أو قيادة ذاتية (Self-Drive)",
+        heroH3: "توصيل إلى المطار واستقبال خاص",
+        p1T: "التوفر",
+        p1S: "يُؤكد حسب التواريخ والمسار",
+        p2T: "قيادة ذاتية أو سائق",
+        p2S: "خيارات مرنة لكل رحلة",
+        p3T: "توصيل للمطار",
+        p3S: "باتفاق مسبق في المطار أو المدينة",
+        p4T: "شروط واضحة",
+        p4S: "التأمين والوديعة والإلغاء بوضوح",
+        fleetTitle: "فئات المركبات",
+        fleetSub: "اختر الفئة المناسبة لرحلتك وانتقل مباشرة إلى نموذج الطلب.",
+        badge1: "المدن والمناطق",
+        cat1Title: "سيدان / هايبرد",
+        cat1Desc: "تنقل هادئ واقتصادي في تبليسي وكاخيتي وماتسخيتا والطرق الرئيسية.",
+        cat1S1: "السعة: 1–4 ركاب · 2–3 حقائب",
+        cat1S2: "القيادة: مع سائق أو قيادة ذاتية",
+        badge2: "الجبال و 4×4",
+        cat2Title: "دفع رباعي 4×4 / طرق جبلية",
+        cat2Desc: "مركبات دفع رباعي لكازبيغي وبشاف-خيفسوريتي (شارغالي) والطرق الجبلية.",
+        cat2S1: "السعة: 1–4 ركاب · 3–4 حقائب",
+        cat2S2: "القيادة: مع سائق أو قيادة ذاتية",
+        badge3: "عائلات و VIP",
+        cat3Title: "سيارة VIP / ميني فان",
+        cat3Desc: "مقصورة واسعة واستقبال في المطار للعائلات والضيوف والوفود.",
+        cat3S1: "السعة: 5–8 ركاب · مساحة أمتعة كبيرة",
+        cat3S2: "القيادة: مع سائق خاص",
+        catBtn: "اطلب هذه الفئة",
+        jetTag: "خدمة طيران عبر شركاء",
+        jetTitle: "طلب طائرة خاصة",
+        jetDesc: "للرحلات الخاصة أو رحلات الأعمال، يمكننا البحث وتنسيق خيارات الطيران الخاص مع توفير سيارة VIP للاستقبال في الوجهة.",
+        jetRoleTitle: "دور المشغلين الشركاء:",
+        jetPartnerNote: "تُنفذ رحلات الطيران العارض بواسطة مشغلي طيران شركاء مرخصين وفق توفر الطائرات والتصاريح وشروط المشغل.",
+        jetCardTitle: "آلية التنسيق",
+        jetS1: "1. حدد نقاط المغادرة والوصول والتاريخ وعدد الركاب.",
+        jetS2: "2. نتحقق من الخيارات المتاحة عبر المشغلين الشركاء.",
+        jetS3: "3. يمكن إضافة النقل البري VIP عند الوصول.",
+        jetCta: "اطلب عرض طيران خاص",
+        newsTitle: "الأخبار والتحديثات",
+        newsSub: "المسارات الحالية والتحديثات الموسمية وأخبار الخدمات.",
+        adminBtn: "إضافة خبر (المالك)",
+        adminPanelTitle: "نشر خبر (للمالك فقط)",
+        adminLockBtn: "إغلاق",
+        lblNewsTitle: "العنوان *",
+        lblNewsDate: "التاريخ",
+        lblNewsBody: "النص *",
+        publishNewsBtn: "نشر الخبر",
+        delNewsBtn: "حذف",
+        formSectionTitle: "اطلب عرض سعر",
+        formSectionSub: "اختر الخدمة وفئة المركبة لتتغير الحقول تلقائياً وتجهز رسالتك لواتساب.",
+        lblKind: "الخدمة *",
+        lblCategory: "فئة المركبة *",
+        optCar: "1. تأجير سيارات",
+        optMountain: "2. مسار جبلي 4×4",
+        optTransfer: "3. نقل من/إلى المطار أو المدينة",
+        optCharter: "4. طيران خاص (عبر شريك)",
+        lblPickupDate: "تاريخ الاستلام",
+        lblReturnDate: "تاريخ التسليم",
+        lblDriver: "نوع القيادة",
+        drvWith: "مع سائق",
+        drvSelf: "قيادة ذاتية (Self-Drive)",
+        lblDelivery: "التوصيل إلى المطار",
+        delNo: "غير مطلوب / استلام بالمدينة",
+        delYes: "نعم، توصيل إلى المطار",
+        lblOrigin: "نقطة الاستلام / المغادرة",
+        lblDest: "الوجهة",
+        lblTripDate: "تاريخ الرحلة",
+        lblPax: "عدد الركاب",
+        lblNote: "ملاحظات إضافية (اختياري)",
+        submitBtn: "فتح الطلب في واتساب",
+        submitHint: "ستقوم بمراجعة الرسالة وإرسالها بنفسك عبر واتساب.",
+        termsTitle: "الشروط الأساسية",
+        tPricingTitle: "التسعير والاتفاق الفردي",
+        tPricingDesc: "يتم إعداد العرض بشكل فردي حسب فئة المركبة ومدة التأجير والمسار والخدمات الإضافية.",
+        tAvailTitle: "توفر المركبات",
+        tAvailDesc: "يُؤكد توفر المركبة المحددة عند الطلب وفق التواريخ والوجهة المختارة.",
+        tInsDepTitle: "التأمين والوديعة",
+        tInsDepDesc: "تُسلّم المركبات بتأمين سارٍ وفحص فني؛ وتعتمد الوديعة على الفئة والمدة ونوع القيادة.",
+        tSelfTitle: "شروط القيادة الذاتية",
+        tSelfDesc: "تتطلب القيادة الذاتية رخصة قيادة سارية واستيفاء شروط العمر والمستندات المطلوبة.",
+        tDelTitle: "إمكانية التوصيل للمطار",
+        tDelDesc: "يمكن ترتيب توصيل المركبة أو الاستقبال في المطار في الموعد المحدد باتفاق مسبق.",
+        tCancelTitle: "شروط الإلغاء",
+        tCancelDesc: "يتم النظر في تعديل المواعيد أو الإلغاء باتفاق مسبق وتأكيد التفاصيل قبل الحجز عبر واتساب.",
+        footerSub: "تواصل مباشر / واتساب: +995 599 426 782",
+        copyright: "© 2026 Rent Car Two Roots Travel. جميع الحقوق محفوظة.",
+        partnerFoot: "تُنفذ رحلات الطيران الخاص عبر مشغلي طيران شركاء."
       }
     };
+
+    function getNewsItems() {
+      try {
+        const raw = localStorage.getItem(NEWS_STORAGE_KEY);
+        if (!raw) return defaultNews.slice();
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) && parsed.length ? parsed : defaultNews.slice();
+      } catch (e) {
+        return defaultNews.slice();
+      }
+    }
+
+    function saveNewsItems(items) {
+      try {
+        localStorage.setItem(NEWS_STORAGE_KEY, JSON.stringify(items));
+      } catch (e) {}
+    }
+
+    function renderNews() {
+      const listEl = document.getElementById("newsList");
+      const items = getNewsItems();
+      const delLabel = copy[currentLang].delNewsBtn;
+
+      listEl.innerHTML = "";
+      items.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "news-card";
+
+        const dateEl = document.createElement("span");
+        dateEl.className = "news-date";
+        dateEl.textContent = item.date || "";
+
+        const h3 = document.createElement("h3");
+        h3.textContent = item.title;
+
+        const p = document.createElement("p");
+        p.textContent = item.body;
+
+        card.appendChild(dateEl);
+        card.appendChild(h3);
+        card.appendChild(p);
+
+        if (adminUnlocked) {
+          const delWrap = document.createElement("div");
+          delWrap.className = "news-del-row";
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.className = "btn btn-danger btn-small";
+          delBtn.textContent = delLabel;
+          delBtn.onclick = () => deleteNewsItem(item.id);
+          delWrap.appendChild(delBtn);
+          card.appendChild(delWrap);
+        }
+
+        listEl.appendChild(card);
+      });
+    }
+
+    function openAdminModal() {
+      if (adminUnlocked) {
+        document.getElementById("adminPanel").classList.add("open");
+        return;
+      }
+      const promptText = currentLang === "ar"
+        ? "أدخل رمز PIN الخاص بالمالك لإضافة أو حذف الأخبار:"
+        : currentLang === "en"
+          ? "Enter owner PIN to add or delete news:"
+          : "შეიყვანე მფლობელის PIN კოდი სიახლეების დასამატებლად:";
+      const entered = window.prompt(promptText);
+      if (entered === null) return;
+      if (entered.trim() === ADMIN_PIN) {
+        adminUnlocked = true;
+        document.getElementById("adminPanel").classList.add("open");
+        renderNews();
+      } else {
+        const errText = currentLang === "ar" ? "رمز PIN غير صحيح" : currentLang === "en" ? "Incorrect PIN" : "არასწორი PIN კოდი";
+        window.alert(errText);
+      }
+    }
+
+    function lockAdmin() {
+      adminUnlocked = false;
+      document.getElementById("adminPanel").classList.remove("open");
+      renderNews();
+    }
+
+    function handleNewsAdd(e) {
+      e.preventDefault();
+      if (!adminUnlocked) return;
+      const titleVal = document.getElementById("newsTitleInput").value.trim();
+      const dateVal = document.getElementById("newsDateInput").value.trim() || new Date().toISOString().slice(0, 10);
+      const bodyVal = document.getElementById("newsBodyInput").value.trim();
+      if (!titleVal || !bodyVal) return;
+
+      const items = getNewsItems();
+      items.unshift({
+        id: "n_" + Date.now(),
+        date: dateVal,
+        title: titleVal,
+        body: bodyVal
+      });
+      saveNewsItems(items);
+      document.getElementById("newsForm").reset();
+      renderNews();
+    }
+
+    function deleteNewsItem(id) {
+      if (!adminUnlocked) return;
+      const filtered = getNewsItems().filter((item) => item.id !== id);
+      saveNewsItems(filtered.length ? filtered : defaultNews.slice());
+      renderNews();
+    }
 
     function toggleMenu() {
       const menu = document.getElementById("mobileMenu");
@@ -889,7 +1250,7 @@
       list.forEach((item) => {
         const option = document.createElement("option");
         option.value = item.id;
-        option.textContent = item[currentLang];
+        option.textContent = item[currentLang] || item.en;
         select.appendChild(option);
       });
 
@@ -927,8 +1288,9 @@
     }
 
     function setLang(lang) {
-      currentLang = lang === "en" ? "en" : "ka";
+      currentLang = (lang === "en" || lang === "ar") ? lang : "ka";
       document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
       const t = copy[currentLang];
 
       document.querySelectorAll("[data-t]").forEach((el) => {
@@ -936,17 +1298,16 @@
         if (t[key]) el.textContent = t[key];
       });
 
-      ["btn-ka", "m-btn-ka"].forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.classList.toggle("active", currentLang === "ka");
-      });
-      ["btn-en", "m-btn-en"].forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) el.classList.toggle("active", currentLang === "en");
+      ["ka", "en", "ar"].forEach((code) => {
+        ["btn-" + code, "m-btn-" + code].forEach((id) => {
+          const el = document.getElementById(id);
+          if (el) el.classList.toggle("active", currentLang === code);
+        });
       });
 
       populateCategories();
       updateFields();
+      renderNews();
     }
 
     function getServiceLabel(kind, lang) {
@@ -962,9 +1323,15 @@
           mountain: "4×4 Mountain Route",
           transfer: "Airport / City Transfer",
           charter: "Private Charter (Via Partner)"
+        },
+        ar: {
+          car: "تأجير سيارات",
+          mountain: "مسار جبلي 4×4",
+          transfer: "نقل من/إلى المطار أو المدينة",
+          charter: "طيران خاص (عبر شريك)"
         }
       };
-      return map[lang][kind] || kind;
+      return (map[lang] && map[lang][kind]) || kind;
     }
 
     function handleQuoteSubmit(e) {
@@ -1003,6 +1370,34 @@
 
         if (note) {
           message += "• დამატებით: " + note + "\n";
+        }
+      } else if (currentLang === "ar") {
+        message = "مرحباً Rent Car Two Roots Travel! أرغب في طلب عرض سعر:\n";
+        message += "• الخدمة: " + getServiceLabel(kind, "ar") + "\n";
+        message += "• الفئة: " + categoryText + "\n";
+
+        if (kind === "car" || kind === "mountain") {
+          const pDate = document.getElementById("pickupDate").value || "غير محدد";
+          const rDate = document.getElementById("returnDate").value || "غير محدد";
+          const drv = document.getElementById("driverChoice").value === "with" ? "مع سائق" : "قيادة ذاتية";
+          const del = document.getElementById("airportDelivery").value === "yes" ? "نعم" : "لا";
+          message += "• الاستلام: " + pDate + "\n";
+          message += "• التسليم: " + rDate + "\n";
+          message += "• القيادة: " + drv + "\n";
+          message += "• التوصيل للمطار: " + del + "\n";
+        } else {
+          const orig = document.getElementById("originPlace").value.trim() || "غير محدد";
+          const dest = document.getElementById("destinationPlace").value.trim() || "غير محدد";
+          const tDate = document.getElementById("tripDate").value || "غير محدد";
+          const pax = document.getElementById("passengers").value || "1";
+          message += "• نقطة الانطلاق: " + orig + "\n";
+          message += "• الوجهة: " + dest + "\n";
+          message += "• التاريخ: " + tDate + "\n";
+          message += "• عدد الركاب: " + pax + "\n";
+        }
+
+        if (note) {
+          message += "• ملاحظات: " + note + "\n";
         }
       } else {
         message = "Hello Rent Car Two Roots Travel! I would like a quote:\n";
