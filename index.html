@@ -52,12 +52,10 @@
     }
     .brand-link { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .brand-logo {
-      height: 48px;
-      width: auto;
-      min-width: 48px;
-      object-fit: contain;
-      background: #FFFFFF;
-      padding: 4px 7px;
+      height: 50px;
+      width: 50px;
+      object-fit: cover;
+      background: var(--teal-dark);
       border-radius: 10px;
       border: 1px solid var(--border);
       flex-shrink: 0;
@@ -109,6 +107,14 @@
       padding: 16px 0 22px;
     }
     .mobile-menu.open { display: block; }
+    .mobile-banner {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+    }
     .mobile-links { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
     .mobile-links a { padding: 10px 12px; border-radius: 9px; background: var(--bg); font-size: 14.5px; font-weight: 600; }
     .mobile-actions {
@@ -195,6 +201,14 @@
       flex-direction: column;
       box-shadow: var(--shadow);
     }
+    .fleet-photo {
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+    }
     .fleet-badge {
       align-self: flex-start;
       font-size: 11.5px;
@@ -239,6 +253,13 @@
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: var(--radius);
       padding: 24px;
+    }
+    .charter-photo {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 14px;
     }
     .charter-card h3 { font-size: 18px; margin-bottom: 12px; }
     .charter-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; color: rgba(255, 255, 255, 0.85); margin-bottom: 20px; }
@@ -312,7 +333,7 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand-link" href="#">
-        <img class="brand-logo" src="./1000035640_3.png" alt="Two Roots Travel &amp; Rent Car logo" />
+        <img class="brand-logo" src="./Screenshot_20261130_091925_ChatGPT.jpg" alt="Two Roots Travel logo" />
         <div>
           <span class="brand-title">Rent Car Two Roots Travel</span>
           <span class="brand-sub" data-t="brandSub">ავტოგაქირავება · VIP ტრანსფერები · კერძო ჩარტერი</span>
@@ -338,6 +359,7 @@
 
     <div id="mobileMenu" class="mobile-menu">
       <div class="container">
+        <img class="mobile-banner" src="./file_1796756075303.jpg" alt="Two Roots Travel fleet and charter view" />
         <nav class="mobile-links" aria-label="Mobile navigation">
           <a href="#vehicles" onclick="closeMenu()" data-t="navVehicles">ავტოპარკი</a>
           <a href="#aviation" onclick="closeMenu()" data-t="navAviation">კერძო ჩარტერი</a>
@@ -426,6 +448,7 @@
           </article>
 
           <article class="fleet-card">
+            <img class="fleet-photo" src="./file_1796755297349.jpg" alt="4x4 SUV mountain vehicle" />
             <span class="fleet-badge" data-t="badge2">მთა და 4×4</span>
             <h3 data-t="cat2Title">4×4 SUV / მთის გზები</h3>
             <p data-t="cat2Desc">სრული ამძრავის ავტომობილები ყაზბეგის, ფშავ-ხევსურეთის (ჩარგალი), ტყის გზებისა და მთის მარშრუტებისთვის.</p>
@@ -467,6 +490,7 @@
         </div>
 
         <div class="charter-card">
+          <img class="charter-photo" src="./file_1796756075303.jpg" alt="Private charter and vehicles" />
           <h3 data-t="jetCardTitle">კოორდინაციის პროცესი</h3>
           <ul class="charter-steps">
             <li data-t="jetS1">1. მიუთითებთ გაფრენის/ჩაფრენის პუნქტებს, თარიღსა და მგზავრებს.</li>
