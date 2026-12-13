@@ -46,14 +46,14 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 74px;
+      min-height: 72px;
       padding: 8px 0;
       gap: 12px;
     }
     .brand-link { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .brand-logo {
-      height: 50px;
-      width: 50px;
+      height: 48px;
+      width: 48px;
       object-fit: cover;
       background: var(--teal-dark);
       border-radius: 10px;
@@ -86,6 +86,25 @@
       cursor: pointer;
     }
     .lang-btn.active { background: var(--teal); color: #FFFFFF; }
+
+    /* Always-visible quick language bar above hero on mobile/tablet */
+    .quick-lang-strip {
+      display: none;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 8px 0;
+    }
+    .quick-lang-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .quick-lang-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
 
     .menu-btn {
       display: none;
@@ -151,7 +170,7 @@
     .btn-danger { background: #9E2A2B; color: #FFFFFF; border-color: #9E2A2B; }
 
     .hero {
-      padding: 56px 0 52px;
+      padding: 46px 0 52px;
       border-bottom: 1px solid var(--border);
       background: linear-gradient(180deg, #F5F2EB 0%, #EDE8DD 100%);
     }
@@ -283,7 +302,6 @@
     .charter-card h3 { font-size: 18px; margin-bottom: 12px; }
     .charter-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; color: rgba(255, 255, 255, 0.85); margin-bottom: 20px; }
 
-    /* ================= NEWS & ADMIN WINDOW ================= */
     .news-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .news-card {
       background: var(--surface);
@@ -373,6 +391,7 @@
     @media (max-width: 1024px) {
       .nav-desktop { display: none; }
       .menu-btn { display: inline-flex; }
+      .quick-lang-strip { display: block; }
     }
     @media (max-width: 920px) {
       .hero-grid, .charter-grid, .quote-grid, .fleet-grid, .news-grid { grid-template-columns: 1fr; }
@@ -435,6 +454,17 @@
       </div>
     </div>
   </header>
+
+  <div class="quick-lang-strip" aria-label="Quick language bar">
+    <div class="container quick-lang-inner">
+      <span class="quick-lang-label" data-t="quickLangLabel">ენა / Language:</span>
+      <div class="lang-switch" role="group" aria-label="Quick language switcher">
+        <button id="q-btn-ka" class="lang-btn active" type="button" onclick="setLang('ka')">ქარ</button>
+        <button id="q-btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
+        <button id="q-btn-ar" class="lang-btn" type="button" onclick="setLang('ar')">العربية</button>
+      </div>
+    </div>
+  </div>
 
   <main>
     <section class="hero">
@@ -561,7 +591,6 @@
       </div>
     </section>
 
-    <!-- NEWS & OWNER-ONLY PUBLISHER -->
     <section id="news" class="section">
       <div class="container">
         <div class="section-head-row">
@@ -579,7 +608,7 @@
         <div id="adminPanel" class="admin-box">
           <div class="admin-header">
             <h3 style="color:var(--teal-dark); font-size:18px;" data-t="adminPanelTitle">სიახლის გამოქვეყნება (მხოლოდ ადმინისტრატორისთვის)</h3>
-            <button type="button" class="btn btn-outline btn-small" onclick="lockAdmin()" data-t="adminLockBtn">გამოსვლა / დახურვა</button>
+            <button type="button" class="btn btn-outline btn-small" onclick="lockAdmin()" data-t="adminLockBtn">დახურვა</button>
           </div>
           <form id="newsForm" onsubmit="handleNewsAdd(event)">
             <div class="form-row">
@@ -802,6 +831,7 @@
     const copy = {
       ka: {
         brandSub: "ავტოგაქირავება · VIP ტრანსფერები · კერძო ჩარტერი",
+        quickLangLabel: "ენა:",
         navVehicles: "ავტოპარკი",
         navAviation: "კერძო ჩარტერი",
         navNews: "სიახლეები",
@@ -906,6 +936,7 @@
       },
       en: {
         brandSub: "CAR RENTAL · VIP TRANSFERS · PRIVATE CHARTER",
+        quickLangLabel: "Language:",
         navVehicles: "Fleet",
         navAviation: "Private Charter",
         navNews: "News",
@@ -1010,6 +1041,7 @@
       },
       ar: {
         brandSub: "تأجير سيارات · نقل VIP · طيران خاص",
+        quickLangLabel: "اللغة:",
         navVehicles: "الأسطول",
         navAviation: "طيران خاص",
         navNews: "الأخبار",
@@ -1299,7 +1331,7 @@
       });
 
       ["ka", "en", "ar"].forEach((code) => {
-        ["btn-" + code, "m-btn-" + code].forEach((id) => {
+        ["btn-" + code, "m-btn-" + code, "q-btn-" + code].forEach((id) => {
           const el = document.getElementById(id);
           if (el) el.classList.toggle("active", currentLang === code);
         });
