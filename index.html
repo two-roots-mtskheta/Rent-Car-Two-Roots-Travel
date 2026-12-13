@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Rent Car Two Roots Travel — ბიზნეს კლასის ავტოგაქირავება, 4x4 მთის მარშრუტები, VIP ტრანსფერები და კერძო ჩარტერის მოთხოვნები საქართველოში." />
+  <meta name="description" content="Rent Car Two Roots Travel — Car rental, 4x4 mountain routes, airport transfers, and partner private jet charter requests." />
   <meta name="theme-color" content="#082223" />
-  <title>Rent Car Two Roots Travel | ავტოგაქირავება და ტრანსფერები</title>
+  <title>Rent Car Two Roots Travel | საქართველო შენი ტემპით</title>
   <style>
     :root {
       --bg: #F5F2EB;
@@ -23,48 +23,25 @@
       --shadow: 0 10px 28px rgba(8, 34, 35, 0.07);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Georgian", Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
     }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { width: min(1160px, 92%); margin: 0 auto; }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    .container {
-      width: min(1160px, 92%);
-      margin: 0 auto;
-    }
-
-    /* ================= HEADER & MOBILE MENU ================= */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 100;
       background: rgba(245, 242, 235, 0.96);
-      backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
-
     .topbar-inner {
       display: flex;
       align-items: center;
@@ -73,14 +50,7 @@
       padding: 8px 0;
       gap: 14px;
     }
-
-    .brand-link {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      min-width: 0;
-    }
-
+    .brand-link { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .brand-logo {
       height: 48px;
       width: auto;
@@ -92,46 +62,12 @@
       border: 1px solid var(--border);
       flex-shrink: 0;
     }
+    .brand-title { display: block; font-size: 15.5px; font-weight: 700; color: var(--teal-dark); line-height: 1.2; }
+    .brand-sub { display: block; font-size: 11px; font-weight: 600; color: var(--copper); margin-top: 2px; }
 
-    .brand-title {
-      display: block;
-      font-size: 15.5px;
-      font-weight: 700;
-      color: var(--teal-dark);
-      line-height: 1.2;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .brand-sub {
-      display: block;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--copper);
-      margin-top: 2px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .nav-desktop {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .nav-links a:hover {
-      color: var(--copper);
-    }
+    .nav-desktop { display: flex; align-items: center; gap: 24px; }
+    .nav-links { display: flex; align-items: center; gap: 20px; font-size: 14px; font-weight: 600; }
+    .nav-links a:hover { color: var(--copper); }
 
     .lang-switch {
       display: inline-flex;
@@ -140,7 +76,6 @@
       border-radius: 9px;
       padding: 2px;
     }
-
     .lang-btn {
       border: 0;
       background: transparent;
@@ -151,11 +86,7 @@
       border-radius: 7px;
       cursor: pointer;
     }
-
-    .lang-btn.active {
-      background: var(--teal);
-      color: #FFFFFF;
-    }
+    .lang-btn.active { background: var(--teal); color: #FFFFFF; }
 
     .menu-btn {
       display: none;
@@ -170,35 +101,16 @@
       font-size: 20px;
       font-weight: 700;
       cursor: pointer;
-      flex-shrink: 0;
     }
-
     .mobile-menu {
       display: none;
       background: var(--surface);
       border-bottom: 1px solid var(--border);
       padding: 16px 0 22px;
     }
-
-    .mobile-menu.open {
-      display: block;
-    }
-
-    .mobile-links {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    .mobile-links a {
-      padding: 10px 12px;
-      border-radius: 9px;
-      background: var(--bg);
-      font-size: 14.5px;
-      font-weight: 600;
-    }
-
+    .mobile-menu.open { display: block; }
+    .mobile-links { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+    .mobile-links a { padding: 10px 12px; border-radius: 9px; background: var(--bg); font-size: 14.5px; font-weight: 600; }
     .mobile-actions {
       display: flex;
       align-items: center;
@@ -208,7 +120,6 @@
       border-top: 1px solid var(--border);
     }
 
-    /* ================= BUTTONS ================= */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -220,56 +131,20 @@
       font-weight: 600;
       cursor: pointer;
       border: 1px solid transparent;
-      transition: background-color 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
     }
+    .btn-primary { background: var(--copper); color: #FFFFFF; border-color: var(--copper); }
+    .btn-primary:hover { background: var(--copper-dark); }
+    .btn-teal { background: var(--teal); color: #FFFFFF; border-color: var(--teal); }
+    .btn-teal:hover { background: var(--teal-dark); }
+    .btn-outline { background: var(--surface); color: var(--teal-dark); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--teal); background: var(--surface-soft); }
 
-    .btn-primary {
-      background: var(--copper);
-      color: #FFFFFF;
-      border-color: var(--copper);
-    }
-
-    .btn-primary:hover {
-      background: var(--copper-dark);
-      transform: translateY(-1px);
-    }
-
-    .btn-teal {
-      background: var(--teal);
-      color: #FFFFFF;
-      border-color: var(--teal);
-    }
-
-    .btn-teal:hover {
-      background: var(--teal-dark);
-      transform: translateY(-1px);
-    }
-
-    .btn-outline {
-      background: var(--surface);
-      color: var(--teal-dark);
-      border-color: var(--border);
-    }
-
-    .btn-outline:hover {
-      border-color: var(--teal);
-      background: var(--surface-soft);
-    }
-
-    /* ================= HERO & SUMMARY BAR ================= */
     .hero {
-      padding: 58px 0 54px;
+      padding: 56px 0 52px;
       border-bottom: 1px solid var(--border);
       background: linear-gradient(180deg, #F5F2EB 0%, #EDE8DD 100%);
     }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 36px;
-      align-items: center;
-    }
-
+    .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 36px; align-items: center; }
     .eyebrow {
       display: inline-block;
       font-size: 11.5px;
@@ -281,55 +156,14 @@
       border-radius: 999px;
       margin-bottom: 14px;
     }
+    .hero h1 { font-size: clamp(30px, 4.3vw, 48px); line-height: 1.15; color: var(--teal-dark); margin-bottom: 16px; }
+    .hero-desc { font-size: 16px; color: var(--muted); max-width: 560px; margin-bottom: 24px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
 
-    .hero h1 {
-      font-size: clamp(30px, 4.3vw, 48px);
-      line-height: 1.15;
-      color: var(--teal-dark);
-      margin-bottom: 16px;
-    }
-
-    .hero-desc {
-      font-size: 16px;
-      color: var(--muted);
-      max-width: 560px;
-      margin-bottom: 24px;
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .hero-card {
-      background: var(--teal-dark);
-      color: #FFFFFF;
-      border-radius: var(--radius);
-      padding: 28px;
-      box-shadow: var(--shadow);
-    }
-
-    .hero-card-tag {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      color: var(--gold);
-      display: block;
-      margin-bottom: 8px;
-    }
-
-    .hero-card h3 {
-      font-size: 20px;
-      margin-bottom: 10px;
-    }
-
-    .hero-card p {
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.82);
-      margin-bottom: 18px;
-    }
-
+    .hero-card { background: var(--teal-dark); color: #FFFFFF; border-radius: var(--radius); padding: 28px; box-shadow: var(--shadow); }
+    .hero-card-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.6px; color: var(--gold); display: block; margin-bottom: 8px; }
+    .hero-card h3 { font-size: 20px; margin-bottom: 10px; }
+    .hero-card p { font-size: 13.5px; color: rgba(255, 255, 255, 0.82); margin-bottom: 18px; }
     .hero-list {
       list-style: none;
       display: flex;
@@ -339,64 +173,19 @@
       border-top: 1px solid rgba(255, 255, 255, 0.14);
       font-size: 13.5px;
     }
+    .hero-list li::before { content: "✓ "; color: var(--gold); font-weight: 700; }
 
-    .hero-list li::before {
-      content: "✓ ";
-      color: var(--gold);
-      font-weight: 700;
-    }
+    .pillars { background: var(--surface); border-bottom: 1px solid var(--border); padding: 20px 0; }
+    .pillars-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .pillar strong { display: block; font-size: 14px; color: var(--teal-dark); }
+    .pillar span { font-size: 12.5px; color: var(--muted); }
 
-    .pillars {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 20px 0;
-    }
+    .section { padding: 68px 0; }
+    .section-head { max-width: 680px; margin-bottom: 34px; }
+    .section-head h2 { font-size: clamp(24px, 3.2vw, 34px); line-height: 1.2; color: var(--teal-dark); margin-bottom: 8px; }
+    .section-head p { font-size: 15px; color: var(--muted); }
 
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-
-    .pillar strong {
-      display: block;
-      font-size: 14px;
-      color: var(--teal-dark);
-    }
-
-    .pillar span {
-      font-size: 12.5px;
-      color: var(--muted);
-    }
-
-    /* ================= FLEET SECTION ================= */
-    .section {
-      padding: 68px 0;
-    }
-
-    .section-head {
-      max-width: 680px;
-      margin-bottom: 34px;
-    }
-
-    .section-head h2 {
-      font-size: clamp(24px, 3.2vw, 34px);
-      line-height: 1.2;
-      color: var(--teal-dark);
-      margin-bottom: 8px;
-    }
-
-    .section-head p {
-      font-size: 15px;
-      color: var(--muted);
-    }
-
-    .fleet-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-
+    .fleet-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
     .fleet-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -406,7 +195,6 @@
       flex-direction: column;
       box-shadow: var(--shadow);
     }
-
     .fleet-badge {
       align-self: flex-start;
       font-size: 11.5px;
@@ -417,19 +205,8 @@
       border-radius: 999px;
       margin-bottom: 12px;
     }
-
-    .fleet-card h3 {
-      font-size: 18.5px;
-      color: var(--teal-dark);
-      margin-bottom: 8px;
-    }
-
-    .fleet-card p {
-      font-size: 13.5px;
-      color: var(--muted);
-      margin-bottom: 16px;
-    }
-
+    .fleet-card h3 { font-size: 18.5px; color: var(--teal-dark); margin-bottom: 8px; }
+    .fleet-card p { font-size: 13.5px; color: var(--muted); margin-bottom: 16px; }
     .specs {
       list-style: none;
       border-top: 1px solid var(--border);
@@ -441,48 +218,13 @@
       gap: 7px;
       font-size: 13px;
     }
+    .specs li::before { content: "— "; color: var(--copper); font-weight: 700; }
 
-    .specs li::before {
-      content: "— ";
-      color: var(--copper);
-      font-weight: 700;
-    }
-
-    /* ================= PRIVATE CHARTER SECTION ================= */
-    .charter-band {
-      background: var(--teal-dark);
-      color: #FFFFFF;
-      padding: 68px 0;
-    }
-
-    .charter-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 32px;
-      align-items: center;
-    }
-
-    .charter-tag {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--gold);
-      margin-bottom: 10px;
-      letter-spacing: 0.5px;
-    }
-
-    .charter-band h2 {
-      font-size: clamp(25px, 3.3vw, 35px);
-      line-height: 1.2;
-      margin-bottom: 12px;
-    }
-
-    .charter-band p {
-      font-size: 15px;
-      color: rgba(255, 255, 255, 0.85);
-      margin-bottom: 18px;
-    }
-
+    .charter-band { background: var(--teal-dark); color: #FFFFFF; padding: 68px 0; }
+    .charter-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 32px; align-items: center; }
+    .charter-tag { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
+    .charter-band h2 { font-size: clamp(25px, 3.3vw, 35px); line-height: 1.2; margin-bottom: 12px; }
+    .charter-band p { font-size: 15px; color: rgba(255, 255, 255, 0.85); margin-bottom: 18px; }
     .partner-box {
       background: rgba(255, 255, 255, 0.07);
       border-left: 3px solid var(--copper);
@@ -491,74 +233,22 @@
       font-size: 13.5px;
       color: rgba(255, 255, 255, 0.92);
     }
-
-    .partner-box strong {
-      display: block;
-      color: var(--gold);
-      margin-bottom: 4px;
-    }
-
+    .partner-box strong { display: block; color: var(--gold); margin-bottom: 4px; }
     .charter-card {
       background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: var(--radius);
       padding: 24px;
     }
+    .charter-card h3 { font-size: 18px; margin-bottom: 12px; }
+    .charter-steps { list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; color: rgba(255, 255, 255, 0.85); margin-bottom: 20px; }
 
-    .charter-card h3 {
-      font-size: 18px;
-      margin-bottom: 12px;
-    }
-
-    .charter-steps {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.85);
-      margin-bottom: 20px;
-    }
-
-    /* ================= QUOTE FORM & TERMS ================= */
-    .quote-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 24px;
-      align-items: start;
-    }
-
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 26px;
-      box-shadow: var(--shadow);
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      margin-bottom: 14px;
-    }
-
-    .field {
-      margin-bottom: 14px;
-    }
-
-    .field:last-child {
-      margin-bottom: 0;
-    }
-
-    label {
-      display: block;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--teal-dark);
-      margin-bottom: 6px;
-    }
-
+    .quote-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; align-items: start; }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px; }
+    .field { margin-bottom: 14px; }
+    .field:last-child { margin-bottom: 0; }
+    label { display: block; font-size: 12.5px; font-weight: 600; color: var(--teal-dark); margin-bottom: 6px; }
     input, select, textarea {
       width: 100%;
       background: var(--bg);
@@ -569,64 +259,18 @@
       color: var(--text);
       font-family: inherit;
     }
+    input:focus, select:focus, textarea:focus { outline: none; border-color: var(--copper); background: #FFFFFF; }
+    .dynamic-group { display: none; }
+    .dynamic-group.active { display: block; }
+    .submit-hint { font-size: 12.5px; color: var(--muted); margin-top: 10px; text-align: center; }
 
-    input:focus, select:focus, textarea:focus {
-      outline: none;
-      border-color: var(--copper);
-      background: #FFFFFF;
-    }
+    .terms-list { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+    .terms-list li { border-bottom: 1px solid var(--border); padding-bottom: 14px; }
+    .terms-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+    .terms-list strong { display: block; font-size: 14px; color: var(--teal-dark); margin-bottom: 4px; }
+    .terms-list span { font-size: 13px; color: var(--muted); }
 
-    .dynamic-group {
-      display: none;
-    }
-
-    .dynamic-group.active {
-      display: block;
-    }
-
-    .submit-hint {
-      font-size: 12.5px;
-      color: var(--muted);
-      margin-top: 10px;
-      text-align: center;
-    }
-
-    .terms-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
-
-    .terms-list li {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 14px;
-    }
-
-    .terms-list li:last-child {
-      border-bottom: 0;
-      padding-bottom: 0;
-    }
-
-    .terms-list strong {
-      display: block;
-      font-size: 14px;
-      color: var(--teal-dark);
-      margin-bottom: 4px;
-    }
-
-    .terms-list span {
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    /* ================= FOOTER ================= */
-    footer {
-      background: var(--teal-dark);
-      color: #FFFFFF;
-      padding: 46px 0 26px;
-    }
-
+    footer { background: var(--teal-dark); color: #FFFFFF; padding: 46px 0 26px; }
     .footer-top {
       display: flex;
       justify-content: space-between;
@@ -636,33 +280,10 @@
       padding-bottom: 24px;
       border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     }
-
-    .footer-phone {
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.84);
-      margin-top: 6px;
-    }
-
-    .footer-url {
-      display: inline-block;
-      margin-top: 8px;
-      font-size: 13px;
-      color: var(--gold);
-      border-bottom: 1px solid rgba(243, 198, 159, 0.45);
-      padding-bottom: 1px;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      font-size: 13.5px;
-    }
-
-    .footer-links a:hover {
-      color: var(--gold);
-    }
-
+    .footer-phone { font-size: 13.5px; color: rgba(255, 255, 255, 0.84); margin-top: 6px; }
+    .footer-url { display: inline-block; margin-top: 8px; font-size: 13px; color: var(--gold); border-bottom: 1px solid rgba(243, 198, 159, 0.45); padding-bottom: 1px; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13.5px; }
+    .footer-links a:hover { color: var(--gold); }
     .footer-bottom {
       padding-top: 18px;
       display: flex;
@@ -674,33 +295,15 @@
     }
 
     @media (max-width: 920px) {
-      .hero-grid,
-      .charter-grid,
-      .quote-grid,
-      .fleet-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .pillars-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
+      .hero-grid, .charter-grid, .quote-grid, .fleet-grid { grid-template-columns: 1fr; }
+      .pillars-grid { grid-template-columns: repeat(2, 1fr); }
     }
-
     @media (max-width: 768px) {
-      .nav-desktop {
-        display: none;
-      }
-
-      .menu-btn {
-        display: inline-flex;
-      }
+      .nav-desktop { display: none; }
+      .menu-btn { display: inline-flex; }
     }
-
     @media (max-width: 540px) {
-      .form-row,
-      .pillars-grid {
-        grid-template-columns: 1fr;
-      }
+      .form-row, .pillars-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -709,11 +312,7 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand-link" href="#">
-        <img
-          class="brand-logo"
-          src="./1000035640_3.png"
-          alt="Two Roots Travel &amp; Rent Car logo"
-        />
+        <img class="brand-logo" src="./1000035640_3.png" alt="Two Roots Travel &amp; Rent Car logo" />
         <div>
           <span class="brand-title">Rent Car Two Roots Travel</span>
           <span class="brand-sub" data-t="brandSub">ავტოგაქირავება · VIP ტრანსფერები · კერძო ჩარტერი</span>
@@ -734,14 +333,7 @@
         </div>
       </div>
 
-      <button
-        id="menuBtn"
-        class="menu-btn"
-        type="button"
-        aria-label="Toggle menu"
-        aria-expanded="false"
-        onclick="toggleMenu()"
-      >☰</button>
+      <button id="menuBtn" class="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu()">☰</button>
     </div>
 
     <div id="mobileMenu" class="mobile-menu">
@@ -757,29 +349,24 @@
             <button id="m-btn-ka" class="lang-btn active" type="button" onclick="setLang('ka')">ქარ</button>
             <button id="m-btn-en" class="lang-btn" type="button" onclick="setLang('en')">EN</button>
           </div>
-          <a href="#quote" class="btn btn-primary" style="padding: 9px 15px; font-size: 13px;" onclick="closeMenu()" data-t="heroCta">
-            მოითხოვე შეთავაზება
-          </a>
+          <a href="#quote" class="btn btn-primary" style="padding: 9px 15px; font-size: 13px;" onclick="closeMenu()" data-t="heroCta">მოითხოვე შეთავაზება</a>
         </div>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- 1. Hero -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="eyebrow" data-t="heroEyebrow">TWO ROOTS TRAVEL · GEORGIA</span>
+          <span class="eyebrow" data-t="heroEyebrow">TWO ROOTS TRAVEL · საქართველო</span>
           <h1 data-t="heroTitle">საქართველო შენი ტემპითა და ბიზნეს-კომფორტით</h1>
           <p class="hero-desc" data-t="heroDesc">
             საიმედო ავტოგაქირავება ქალაქისა და მთის მარშრუტებისთვის, აეროპორტის VIP ტრანსფერები და კერძო ჩარტერის მოთხოვნების კოორდინაცია პარტნიორ ოპერატორებთან.
           </p>
           <div class="hero-actions">
             <a href="#quote" class="btn btn-primary" data-t="heroCta">მოითხოვე შეთავაზება</a>
-            <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-t="heroWa">
-              მოგვწერე WhatsApp-ზე
-            </a>
+            <a href="https://wa.me/995599426782" target="_blank" rel="noopener noreferrer" class="btn btn-outline" data-t="heroWa">მოგვწერე WhatsApp-ზე</a>
           </div>
         </div>
 
@@ -798,7 +385,6 @@
       </div>
     </section>
 
-    <!-- Pillars Bar -->
     <div class="pillars">
       <div class="container pillars-grid">
         <div class="pillar">
@@ -820,7 +406,6 @@
       </div>
     </div>
 
-    <!-- 2. Vehicle Categories -->
     <section id="vehicles" class="section">
       <div class="container">
         <div class="section-head">
@@ -837,9 +422,7 @@
               <li data-t="cat1S1">ტევადობა: 1–4 მგზავრი · 2–3 ჩემოდანი</li>
               <li data-t="cat1S2">მართვა: მძღოლით ან მძღოლის გარეშე</li>
             </ul>
-            <button type="button" class="btn btn-outline" style="width:100%;" onclick="selectService('car', 'sedan')" data-t="catBtn">
-              ამ კატეგორიაზე მოთხოვნა
-            </button>
+            <button type="button" class="btn btn-outline" style="width:100%;" onclick="selectService('car', 'sedan')" data-t="catBtn">ამ კატეგორიაზე მოთხოვნა</button>
           </article>
 
           <article class="fleet-card">
@@ -850,9 +433,7 @@
               <li data-t="cat2S1">ტევადობა: 1–4 მგზავრი · 3–4 ჩემოდანი</li>
               <li data-t="cat2S2">მართვა: მძღოლით ან მძღოლის გარეშე</li>
             </ul>
-            <button type="button" class="btn btn-teal" style="width:100%;" onclick="selectService('car', 'suv')" data-t="catBtn">
-              ამ კატეგორიაზე მოთხოვნა
-            </button>
+            <button type="button" class="btn btn-teal" style="width:100%;" onclick="selectService('car', 'suv')" data-t="catBtn">ამ კატეგორიაზე მოთხოვნა</button>
           </article>
 
           <article class="fleet-card">
@@ -863,15 +444,12 @@
               <li data-t="cat3S1">ტევადობა: 5–8 მგზავრი · დიდი ბარგის სივრცე</li>
               <li data-t="cat3S2">მართვა: პირადი მძღოლით</li>
             </ul>
-            <button type="button" class="btn btn-outline" style="width:100%;" onclick="selectService('transfer', 'vip')" data-t="catBtn">
-              ამ კატეგორიაზე მოთხოვნა
-            </button>
+            <button type="button" class="btn btn-outline" style="width:100%;" onclick="selectService('transfer', 'vip')" data-t="catBtn">ამ კატეგორიაზე მოთხოვნა</button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 3. Private Jet Charter (Partner Operators) -->
     <section id="aviation" class="charter-band">
       <div class="container charter-grid">
         <div>
@@ -895,14 +473,11 @@
             <li data-t="jetS2">2. პარტნიორი ოპერატორების მეშვეობით ვამოწმებთ ვარიანტებს.</li>
             <li data-t="jetS3">3. საჭიროებისამებრ ვამატებთ სახმელეთო ტრანსფერს.</li>
           </ul>
-          <button type="button" class="btn btn-primary" style="width:100%;" onclick="selectService('jet', 'jet')" data-t="jetCta">
-            მოითხოვე ჩარტერის შეთავაზება
-          </button>
+          <button type="button" class="btn btn-primary" style="width:100%;" onclick="selectService('jet', 'jet')" data-t="jetCta">მოითხოვე ჩარტერის შეთავაზება</button>
         </div>
       </div>
     </section>
 
-    <!-- 4. Request Form + Terms -->
     <section id="quote" class="section">
       <div class="container">
         <div class="section-head">
@@ -929,7 +504,6 @@
                 </div>
               </div>
 
-              <!-- Car Rental Fields -->
               <div id="carFields" class="dynamic-group active">
                 <div class="form-row">
                   <div class="field">
@@ -950,7 +524,6 @@
                 </div>
               </div>
 
-              <!-- Transfer / Jet Fields -->
               <div id="transferFields" class="dynamic-group">
                 <div class="form-row">
                   <div class="field">
@@ -979,12 +552,8 @@
                 <textarea id="extraNote" rows="2" placeholder="ბარგი, ენა, ბავშვის სავარძელი ან მარშრუტის სურვილი..."></textarea>
               </div>
 
-              <button type="submit" class="btn btn-primary" style="width:100%; margin-top:6px;" data-t="submitBtn">
-                გახსენი მოთხოვნა WhatsApp-ში
-              </button>
-              <p class="submit-hint" data-t="submitHint">
-                შეტყობინებას WhatsApp-ში გადაამოწმებ და თავად გაგზავნი.
-              </p>
+              <button type="submit" class="btn btn-primary" style="width:100%; margin-top:6px;" data-t="submitBtn">გახსენი მოთხოვნა WhatsApp-ში</button>
+              <p class="submit-hint" data-t="submitHint">შეტყობინებას WhatsApp-ში გადაამოწმებ და თავად გაგზავნი.</p>
             </form>
           </div>
 
